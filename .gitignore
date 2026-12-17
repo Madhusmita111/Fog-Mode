@@ -1,0 +1,18 @@
+# Environment
+.env
+.env.local
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Infra / LocalStack / CDK
+infra/cdk/cdk.out/
+infra/cdk/node_modules/
+infra/.localstack/
+*.zip

@@ -1,0 +1,13 @@
+services:
+  localstack:
+    image: localstack/localstack:3.8
+    container_name: fogmode-localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=dynamodb,sqs,sns,lambda,events,apigateway,s3,logs,sts,iam,cloudformation
+      - DEBUG=0
+      - AWS_DEFAULT_REGION=ap-south-1
+      - PERSISTENCE=0
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock"
